@@ -1,0 +1,29 @@
+{
+  "name": "dsh-batch-requirements",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "批量需求", "en": "Batch Requirements" },
+    "icon": "list",
+    "wants": ["draft"],
+    "contributes": {
+      "composer.actions": [
+        { "id": "open", "label": { "zh": "批量需求", "en": "Batch Req" }, "icon": "list" }
+      ],
+      "panels": [
+        { "id": "batch", "title": { "zh": "批量需求", "en": "Batch" }, "icon": "list", "placement": ["session.tab", "features"] }
+      ]
+    }
+  }
+}
