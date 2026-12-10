@@ -1,4 +1,4 @@
 # id: any unique id; name: must equal "name" in package.json.
 - insert:
     - id: dsh-batch-requirements
-      name: dsh-batch-requirements
+      name: dshgo-batch-requirements
